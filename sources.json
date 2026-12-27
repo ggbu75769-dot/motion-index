@@ -1,0 +1,38 @@
+{
+  "power": {
+    "page": "https://commons.wikimedia.org/wiki/File:Conditioning_Drill_1-_Power_Jump.webm",
+    "author": "Army Combat Fitness Test",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Conditioning_Drill_1-_Power_Jump.webm",
+    "sha256": "013893481ec1d78068fb05c9b44c858924f282a97d82e8be937046a2dc4f97f1"
+  },
+  "tuck": {
+    "page": "https://commons.wikimedia.org/wiki/File:Conditional_Drill-_Tuck_Jump.webm",
+    "author": "Army Combat Fitness Test",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Conditional_Drill-_Tuck_Jump.webm",
+    "sha256": "b49e0a92a22bcfc8e142560285a1da4baddbade3573050a12235d5b29bfe7b7d"
+  },
+  "lunge": {
+    "page": "https://commons.wikimedia.org/wiki/File:Strength_Training_Circuit-_Forward_Lunge.webm",
+    "author": "Army Combat Fitness Test",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Strength_Training_Circuit-_Forward_Lunge.webm",
+    "sha256": "d3f4f3a49f71cf527d63e1f9a1d0de08eec5da5049ca1c22d80478031f3e16ef"
+  },
+  "press": {
+    "page": "https://commons.wikimedia.org/wiki/File:Strength_Training_Circuit-_Overhead_Push_Press.webm",
+    "author": "Army Combat Fitness Test",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Strength_Training_Circuit-_Overhead_Push_Press.webm",
+    "sha256": "8c3620a903efba69bd25a0b4f71127876ffafd49aa28655451e1c252cb2cd89a"
+  },
+  "deadlift": {
+    "page": "https://commons.wikimedia.org/wiki/File:Free_Weight_Training_Assistive_Exercise-_Assistive_Sumo_Deadlift.webm",
+    "author": "Army Combat Fitness Test",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Free_Weight_Training_Assistive_Exercise-_Assistive_Sumo_Deadlift.webm",
+    "sha256": "5dec0898b681627576889bd9fa9ceb3208c0142779fb6dd6376f05dde6a4b9a7"
+  },
+  "stagger": {
+    "page": "https://commons.wikimedia.org/wiki/File:Conditioning_Drill_3-_Alternate_Staggered_Squat_Jump.webm",
+    "author": "Army Combat Fitness Test",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Conditioning_Drill_3-_Alternate_Staggered_Squat_Jump.webm",
+    "sha256": "7e886f245abd5a5f1450232b354464515fd13bfa5250bed731975a8262b54abd"
+  }
+}
